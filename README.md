@@ -2,6 +2,12 @@
 
 This Google Colab notebook automates the creation of custom, hardware-compliant 8-bit indexed `.bmp` borders for GBARunner3 running on Nintendo DS and 3DS flashcarts.
 
+You can see examples of generated borders inside the `examples` folder of this repository:
+
+| | |
+| :---: | :---: |
+| ![Border 1](examples/border1.bmp) | ![Border 2](examples/border2.bmp) |
+
 ## What it does
 
 * Resizes and crops any background image to the native Nintendo DS resolution (256x192).
